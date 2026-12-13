@@ -1,0 +1,6 @@
+{
+  "name": "NEXORA CALC – Ultimate Scientific Calculator",
+  "description": "Precision scientific calculator, complex math engine, 18 all-in-one financial, date, statistics, and engineering unit conversion tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
